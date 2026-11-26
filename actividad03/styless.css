@@ -1,0 +1,59 @@
+table.redTable {
+  border: 1px solid #000000;
+  background-color: #FFFFFF;
+  width: 100%;
+  text-align: center;
+  border-collapse: collapse;
+}
+table.redTable td, table.redTable th {
+  border: 1px solid #000000;
+  padding: 3px 2px;
+}
+table.redTable tbody td {
+  font-size: 13px;
+  color: #000000;
+}
+table.redTable tr:nth-child(even) {
+  background: #FF971E;
+}
+table.redTable thead {
+  background: #FF971E;
+}
+table.redTable thead th {
+  font-size: 19px;
+  font-weight: bold;
+  color: #FFFFFF;
+  text-align: center;
+  border-left: 2px solid #FF971E;
+}
+table.redTable thead th:first-child {
+  border-left: none;
+}
+
+table.redTable tfoot td {
+  font-size: 13px;
+}
+table.redTable tfoot .links {
+  text-align: right;
+}
+table.redTable tfoot .links a{
+  display: inline-block;
+  background: #FFFFFF;
+  color: #A40808;
+  padding: 2px 8px;
+  border-radius: 5px;
+}
+.logoPopeyes{
+    text-align: center;
+    padding: 15px;
+}
+.logoPopeyes img{
+    width: 20%;
+    height: auto;
+}
+table.redTable th.diaDestacado,
+table.redTable td.diaDestacado {
+    background-color: #ee932a;
+    color: #FFFFFF;
+    font-weight: bold;
+}

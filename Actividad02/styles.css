@@ -1,0 +1,114 @@
+.container {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 0%;
+  grid-auto-flow: row;
+  width: 100%;
+  grid-template-areas:
+    "CajaLogo1 CajaLogo2 CajaLogo3 CajaLogo4 CajaLogo5"
+    "TextoLogo1 TextoLogo2 TextoLogo3 TextoLogo4 TextoLogo5";
+}
+
+.CajaLogo1 {
+    grid-area: CajaLogo1;
+}
+
+.CajaLogo2 {
+    grid-area: CajaLogo2;
+}
+
+.CajaLogo3 {
+    grid-area: CajaLogo3;
+}
+
+.CajaLogo4 {
+    grid-area: CajaLogo4;
+}
+
+.CajaLogo5 {
+    grid-area: CajaLogo5;
+}
+
+.TextoLogo1 {
+    grid-area: TextoLogo1;
+}
+
+.TextoLogo2 {
+    grid-area: TextoLogo2;
+}
+
+.TextoLogo3 {
+    grid-area: TextoLogo3;
+}
+
+.TextoLogo4 {
+    grid-area: TextoLogo4;
+}
+
+.TextoLogo5 {
+    grid-area: TextoLogo5;
+}
+
+.CajaLogo1,
+.CajaLogo2,
+.CajaLogo3,
+.CajaLogo4,
+.CajaLogo5 {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.circuloGris {
+    background-color: rgb(242, 242, 242);
+    border-radius: 50%;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    width: 70%;
+    height: 70%;
+    object-fit: contain;
+}
+
+.circuloRojo {
+    background-color: rgb(247, 49, 82);
+    border-radius: 50%;
+    width: 22%;
+    aspect-ratio: 1 / 1;
+    position: absolute;
+    top: 4%;
+    left: 4%;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.numero {
+    font-family: Arial, sans-serif;
+    color: rgb(253, 254, 255);
+    font-size: 165%;
+    font-weight: bold;
+    margin: 0;
+}
+
+.texto {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgb(62, 62, 62);
+    text-align: left;
+    font-size: 80%;
+    font-weight: bold;
+    line-height: 140%;
+    margin-top: 5%;
+    margin-left: 20%;
+    margin-right: 10%;
+    overflow-wrap: break-word;
+}
